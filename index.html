@@ -129,6 +129,7 @@ function tick(){var now=new Date();now.setHours(0,0,0,0);if(+now!=+T){T=now;rend
 setInterval(tick,500);
 addEventListener("hashchange",function(){msg="";reset();render();scrollTo(0,0)});
 fix();render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
 </script>
 </body>
 </html>
